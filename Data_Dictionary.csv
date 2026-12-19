@@ -1,0 +1,59 @@
+Attribute,Stored type,Meaning,Group,Explicit missing count
+CustomerID,int64,Unique customer account identifier,Identifier and target,0
+Churn,object,Whether customer left (Yes/No),Identifier and target,0
+MonthlyRevenue,float64,Monthly Revenue,Billing and usage (numeric),156
+MonthlyMinutes,float64,Monthly Minutes,Billing and usage (numeric),156
+TotalRecurringCharge,float64,Total Recurring Charge,Billing and usage (numeric),156
+DirectorAssistedCalls,float64,Directory assistance calls,Call activity and quality (numeric),156
+OverageMinutes,float64,Overage Minutes,Billing and usage (numeric),156
+RoamingCalls,float64,Roaming Calls,Call activity and quality (numeric),156
+PercChangeMinutes,float64,Change in usage minutes (dataset field),Billing and usage (numeric),367
+PercChangeRevenues,float64,Change in revenue (dataset field),Billing and usage (numeric),367
+DroppedCalls,float64,Dropped Calls,Call activity and quality (numeric),0
+BlockedCalls,float64,Blocked Calls,Call activity and quality (numeric),0
+UnansweredCalls,float64,Unanswered Calls,Call activity and quality (numeric),0
+CustomerCareCalls,float64,Customer Care Calls,Call activity and quality (numeric),0
+ThreewayCalls,float64,Threeway Calls,Call activity and quality (numeric),0
+ReceivedCalls,float64,Received Calls,Call activity and quality (numeric),0
+OutboundCalls,float64,Outbound Calls,Call activity and quality (numeric),0
+InboundCalls,float64,Inbound Calls,Call activity and quality (numeric),0
+PeakCallsInOut,float64,Peak-period incoming and outgoing calls,Call activity and quality (numeric),0
+OffPeakCallsInOut,float64,Off-peak incoming and outgoing calls,Call activity and quality (numeric),0
+DroppedBlockedCalls,float64,Dropped Blocked Calls,Call activity and quality (numeric),0
+CallForwardingCalls,float64,Call Forwarding Calls,Call activity and quality (numeric),0
+CallWaitingCalls,float64,Call Waiting Calls,Call activity and quality (numeric),0
+MonthsInService,int64,Months In Service,Account and equipment (numeric unless noted),0
+UniqueSubs,int64,Number of unique subscriptions,Account and equipment (numeric unless noted),0
+ActiveSubs,int64,Number of active subscriptions,Account and equipment (numeric unless noted),0
+ServiceArea,object,Service area code,Household and customer profile,24
+Handsets,float64,Handsets,Account and equipment (numeric unless noted),1
+HandsetModels,float64,Handset Models,Account and equipment (numeric unless noted),1
+CurrentEquipmentDays,float64,Days using current equipment,Account and equipment (numeric unless noted),1
+AgeHH1,float64,Age of first household member,Household and customer profile,909
+AgeHH2,float64,Age of second household member,Household and customer profile,909
+ChildrenInHH,object,Children In HH,Household and customer profile,0
+HandsetRefurbished,object,Handset Refurbished,Account and equipment (numeric unless noted),0
+HandsetWebCapable,object,Handset Web Capable,Account and equipment (numeric unless noted),0
+TruckOwner,object,Truck Owner,Household and customer profile,0
+RVOwner,object,RVOwner,Household and customer profile,0
+Homeownership,object,Homeownership,Household and customer profile,0
+BuysViaMailOrder,object,Buys Via Mail Order,Household and customer profile,0
+RespondsToMailOffers,object,Responds To Mail Offers,Household and customer profile,0
+OptOutMailings,object,Opt Out Mailings,Household and customer profile,0
+NonUSTravel,object,Non USTravel,Household and customer profile,0
+OwnsComputer,object,Owns Computer,Household and customer profile,0
+HasCreditCard,object,Has Credit Card,Household and customer profile,0
+RetentionCalls,int64,Retention Calls,Retention and referrals,0
+RetentionOffersAccepted,int64,Retention Offers Accepted,Retention and referrals,0
+NewCellphoneUser,object,New Cellphone User,Account and equipment (numeric unless noted),0
+NotNewCellphoneUser,object,Not New Cellphone User,Account and equipment (numeric unless noted),0
+ReferralsMadeBySubscriber,int64,Referrals Made By Subscriber,Retention and referrals,0
+IncomeGroup,int64,Encoded income group,Household and customer profile,0
+OwnsMotorcycle,object,Owns Motorcycle,Household and customer profile,0
+AdjustmentsToCreditRating,int64,Adjustments To Credit Rating,Household and customer profile,0
+HandsetPrice,object,Handset Price,Account and equipment (numeric unless noted),0
+MadeCallToRetentionTeam,object,Made Call To Retention Team,Retention and referrals,0
+CreditRating,object,Ordered credit rating,Household and customer profile,0
+PrizmCode,object,Customer segmentation category,Household and customer profile,0
+Occupation,object,Occupation,Household and customer profile,0
+MaritalStatus,object,Marital Status,Household and customer profile,0
